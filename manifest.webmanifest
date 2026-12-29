@@ -1,0 +1,17 @@
+{
+  "name": "FEEL / FOOD",
+  "short_name": "FEEL/FOOD",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111312",
+  "theme_color": "#111312",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
